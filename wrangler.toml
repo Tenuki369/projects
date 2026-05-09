@@ -1,0 +1,32 @@
+name = "sei-terminal-api"
+main = "src/index.js"
+compatibility_date = "2026-04-17"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ENVIRONMENT = "production"
+SEI_CHAIN_ID = "1329"
+SNAPSHOT_TTL_SECONDS = "7776000"
+
+[[kv_namespaces]]
+binding = "SNAPSHOTS"
+id = "612fa087a08347e6b3fd4b5255540c95"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "169b7dd0235c4cdca355f501cae05736"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sei-terminal"
+database_id = "c728a6d6-8273-4862-a9e1-d08e7eb988f9"
+
+[triggers]
+crons = [
+  "*/5 * * * *",
+  "*/15 * * * *",
+  "0 * * * *"
+]
+
+[observability]
+enabled = true

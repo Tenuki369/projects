@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local development
+# wrangler dev reads .dev.vars automatically
+# .dev.vars is gitignored — never commit it
+
+ETHERSCAN_V2_KEY=your_etherscan_v2_key_here
+GITHUB_TOKEN=ghp_your_token_here
+# TOKEN_TERMINAL_KEY=optional_if_you_have_subscription

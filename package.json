@@ -1,0 +1,23 @@
+{
+  "name": "sei-terminal-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cloudflare Worker backend for SEI Terminal — aggregates all sources, caches snapshots, serves normalized JSON with source tiering + deltas.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "types": "wrangler types",
+    "kv:list": "wrangler kv:key list --binding=SNAPSHOTS",
+    "kv:get": "wrangler kv:key get --binding=SNAPSHOTS",
+    "d1:exec": "wrangler d1 execute sei-terminal --file=./schema.sql",
+    "d1:local": "wrangler d1 execute sei-terminal --local --file=./schema.sql"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240000.0",
+    "wrangler": "^3.80.0"
+  }
+}
